@@ -1,20 +1,22 @@
--- 1. Create and select the database
-CREATE DATABASE IF NOT EXISTS college_db;
-USE college_db;
+CREATE DATABASE dkte_db;
 
--- 2. Create a table
-CREATE TABLE students (
-    id INT AUTO_INCREMENT PRIMARY KEY,
-    name VARCHAR(50) NOT NULL,
-    course VARCHAR(50),
-    marks INT
+USE dkte_db;
+
+CREATE TABLE students(
+    rollno INT,
+    name VARCHAR(20),
+    email VARCHAR(50),
+    city VARCHAR(15)
 );
 
--- 3. Insert sample records
-INSERT INTO students (name, course, marks) VALUES
-('Aarav', 'MERN Stack', 88),
-('Priya', 'Python', 92),
-('Rohan', 'MySQL', 85);
+INSERT INTO students(rollno, name,email, city) VALUES(1,"Anil","anil@gmail.com","mumbai");
+INSERT INTO students(rollno, name,email, city) VALUES(2,"Mukesh","mukesh@gmail.com","pune");
+INSERT INTO students(rollno, name,email, city) VALUES(3,"Rahul","rahul@gmail.com","nagpur");
 
--- 4. View the data
+UPDATE students SET city="mumbai" WHERE rollno = 2; 
+UPDATE students SET city="pune" WHERE rollno = 1; 
+
+SELECT * FROM students;
+
+DELETE FROM students WHERE rollno=3;
 SELECT * FROM students;
