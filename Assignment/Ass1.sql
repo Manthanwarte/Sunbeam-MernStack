@@ -47,8 +47,7 @@ VALUES
 
 --Q3 Display all records from both the users and departments tables
 
-SELECT * FROM users;
-SELECT * FROM departments;
+SELECT * FROM users u JOIN departments d ON u.department_id = d.department_id;
 
 --Q4 Display only the first name, last name, email and phone number of all users
 
