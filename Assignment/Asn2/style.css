@@ -1,0 +1,90 @@
+.auth-body {
+  min-height: 100vh;
+  margin: 0;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  padding: 32px 16px;
+  background: linear-gradient(135deg, #5d6be6 0%, #6c63e8 50%, #7a58df 100%);
+  font-family: system-ui, -apple-system, "Segoe UI", Roboto, Helvetica, Arial, sans-serif;
+}
+
+.auth-card {
+  width: 100%;
+  max-width: 440px;
+  background-color: #ffffff;
+  border-radius: 12px;
+  padding: 40px 36px;
+  box-shadow: 0 18px 40px rgba(35, 28, 88, 0.22);
+}
+
+.auth-title {
+  font-size: 1.75rem;
+  font-weight: 700;
+  color: #212529;
+  margin-bottom: 6px;
+}
+
+.auth-subtitle {
+  font-size: 0.95rem;
+  color: #6c757d;
+  margin-bottom: 24px;
+}
+
+.auth-label {
+  font-size: 0.9rem;
+  font-weight: 600;
+  color: #2b303a;
+  margin-bottom: 6px;
+}
+
+.auth-input {
+  height: 46px;
+  border: 1px solid #d5d9e2;
+  border-radius: 8px;
+  font-size: 0.95rem;
+  color: #212529;
+  padding: 10px 14px;
+}
+
+.auth-input::placeholder {
+  color: #9aa0ac;
+}
+
+.auth-input:focus {
+  border-color: #6474e5;
+  box-shadow: 0 0 0 0.2rem rgba(100, 116, 229, 0.2);
+}
+
+.auth-btn {
+  height: 48px;
+  background-color: #6474e5;
+  border: none;
+  border-radius: 8px;
+  color: #ffffff;
+  font-size: 1rem;
+  font-weight: 600;
+}
+
+.auth-btn:hover,
+.auth-btn:focus,
+.auth-btn:active {
+  background-color: #5363d6;
+  color: #ffffff;
+}
+
+.auth-footer {
+  font-size: 0.9rem;
+  color: #6c757d;
+}
+
+.auth-link {
+  color: #5b6ce2;
+  font-weight: 600;
+  text-decoration: none;
+}
+
+.auth-link:hover {
+  text-decoration: underline;
+  color: #4757cc;
+}
