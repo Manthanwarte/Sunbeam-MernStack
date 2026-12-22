@@ -1,0 +1,197 @@
+<!DOCTYPE html>
+<html>
+
+<head>
+    <title>Counter Application</title>
+
+    <style>
+        body {
+            font-family: Arial;
+            background-color: #f0f5ff;
+            margin: 70;
+            padding: 40px;
+        }
+
+        .container {
+            background-color: white;
+            max-width: 750px;
+            margin: auto;
+            padding: 35px;
+            border-radius: 20px;
+            box-shadow: 0 5px 20px lightgray;
+            text-align: center;
+        }
+
+        h1 {
+            font-size: 35px;
+            color: black;
+            margin-bottom: 40px;
+        }
+
+        #count {
+            background-color: #eeeeee;
+            padding: 30px;
+            font-size: 70px;
+            font-weight: bold;
+            border-radius: 20px;
+            margin-bottom: 35px;
+        }
+
+        .buttons {
+            display: flex;
+            justify-content: center;
+            gap: 15px;
+        }
+
+        button {
+            padding: 18px 25px;
+            font-size: 20px;
+            font-weight: bold;
+            color: white;
+            border: none;
+            border-radius: 12px;
+            cursor: pointer;
+        }
+
+        .decrement {
+            background-color: #e52d20;
+        }
+
+        .increment {
+            background-color: #278b32;
+        }
+
+        .reset {
+            background-color: #777777;
+        }
+
+        .cards {
+            display: flex;
+            justify-content: space-between;
+            gap: 20px;
+            margin-top: 65px;
+        }
+
+        .card {
+            background-color: white;
+            flex: 1;
+            padding: 20px 10px;
+            border-radius: 15px;
+            box-shadow: 0 3px 10px lightgray;
+        }
+
+        .card h2 {
+            font-size: 45px;
+            margin: 0 0 10px;
+        }
+
+        .card p {
+            font-size: 16px;
+            margin: 0;
+        }
+
+        .green {
+            color: green;
+        }
+
+        .red {
+            color: red;
+        }
+
+        .black {
+            color: black;
+        }
+
+        button:hover {
+            opacity: 0.8;
+        }
+    </style>
+</head>
+
+<body>
+
+    <div class="container">
+
+        <h1>🧮 Counter Application</h1>
+
+        <div id="count">0</div>
+
+        <div class="buttons">
+
+            <button class="decrement" onclick="decrement()">
+                − Decrement
+            </button>
+
+            <button class="increment" onclick="increment()">
+                + Increment
+            </button>
+
+            <button class="reset" onclick="reset()">
+                ↻ Reset
+            </button>
+
+        </div>
+
+        <div class="cards">
+
+            <div class="card">
+                <h2 class="green">5</h2>
+                <p>(Positive Value)</p>
+            </div>
+
+            <div class="card">
+                <h2 class="red">-3</h2>
+                <p>(Negative Value)</p>
+            </div>
+
+            <div class="card">
+                <h2 class="black">0</h2>
+                <p>(Zero Value)</p>
+            </div>
+
+        </div>
+
+    </div>
+
+    <script>
+
+        let count = 0;
+
+        function display() {
+
+            let result = document.getElementById("count");
+
+            result.innerHTML = count;
+
+            if (count > 0) {
+                result.style.color = "green";
+            }
+            else if (count < 0) {
+                result.style.color = "red";
+            }
+            else {
+                result.style.color = "black";
+            }
+
+        }
+
+        function increment() {
+            count++;
+            display();
+        }
+
+        function decrement() {
+            count--;
+            display();
+        }
+
+        function reset() {
+            count = 0;
+            display();
+        }
+
+    </script>
+
+</body>
+
+</html>
