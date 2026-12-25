@@ -4,7 +4,7 @@ dotenv.config()
 
 const db = mysql.createPool({
     host : process.env.DB_HOST,
-    port : process.env.DB_PORT || 3306,
+    port : process.env.DB_PORT,
     user : process.env.DB_USER,
     password : process.env.DB_PASSWORD,
     database : process.env.DB_NAME,
@@ -32,7 +32,6 @@ async function getUserByEmail(email) {
         console.log("ERROR:", err)
     }
 }
-
 async function updatePassword(userId, newPasswd) {
     try {
         const sql = "UPDATE users SET passwd=? WHERE id=?"
@@ -43,26 +42,23 @@ async function updatePassword(userId, newPasswd) {
         console.log("ERROR:", err)
     }
 }
-
 async function main() {
     try {
         const users = await getAllUsers()
         console.log(users)
-
         const email = 'nilesh1@gmail.com'
         const user = await getUserByEmail(email)
         if (user != null)
-        //    console.log("Found:", user)
-        //else
-        //    console.log("User Not Found")
+            console.log("Found:", user)
+        else
+           console.log("User Not Found")
 
         // const count = await updatePassword(111, 'admin#123')
-        console.log("Passwords changed:", count)
+        // console.log("Passwords changed:", count)
     } catch(err) {
         console.log("ERROR: ", err)
     } finally {
         await db.end()
     }
 }
-
 main()
